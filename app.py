@@ -1,3 +1,4 @@
+```python
 import streamlit as st
 import pickle
 import tensorflow as tf
@@ -33,11 +34,16 @@ if st.button("Analyser"):
         sequence = tokenizer.texts_to_sequences([cleaned])
         padded = pad_sequences(sequence, maxlen=29)
 
+        st.write("Tweet nettoyé :", cleaned)
+        st.write("Séquence :", sequence)
+
         prediction = model.predict(padded, verbose=0)[0][0]
         st.write("Score prédit :", float(prediction))
+
         if prediction >= 0.5:
             st.success("Sentiment positif 😊")
         else:
             st.error("Sentiment négatif 😞")
     else:
         st.warning("Veuillez saisir un tweet.")
+```
