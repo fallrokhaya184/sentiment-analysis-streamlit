@@ -40,8 +40,8 @@ if st.button("Analyser"):
         st.write("Score prédit :", float(prediction))
 
         if prediction >= 0.5:
-            st.success("Sentiment positif 😊")
-        else:
             st.error("Sentiment négatif 😞")
+        else:
+            st.success("Sentiment positif 😊")
     else:
         st.warning("Veuillez saisir un tweet.")
