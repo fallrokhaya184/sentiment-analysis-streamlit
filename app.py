@@ -34,7 +34,7 @@ if st.button("Analyser"):
         padded = pad_sequences(sequence, maxlen=29)
 
         prediction = model.predict(padded, verbose=0)[0][0]
-
+        st.write("Score prédit :", float(prediction))
         if prediction >= 0.5:
             st.success("Sentiment positif 😊")
         else:
