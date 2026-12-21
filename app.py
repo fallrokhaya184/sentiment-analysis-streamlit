@@ -1,4 +1,3 @@
-```python
 import streamlit as st
 import pickle
 import tensorflow as tf
@@ -46,4 +45,3 @@ if st.button("Analyser"):
             st.error("Sentiment négatif 😞")
     else:
         st.warning("Veuillez saisir un tweet.")
-```
